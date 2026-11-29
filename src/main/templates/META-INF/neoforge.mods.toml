@@ -10,7 +10,7 @@ authors="LD_Anvil"
 description='''
 A mod designed to adapt and ensure compatibility between Confluence: Otherworld and AnvilCraft game flow.
 '''
-logoFile = "assets/confluence_anvil_craft/ageratum/textures/logo.png"
+logoFile = "assets/confluence_anvil_craft/banner.png"
 issueTrackerURL = "https://github.com/Ironnoob73/confluence-anvilcraft/issues"
 
 [modproperties.${mod_id}]

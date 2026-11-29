@@ -1,11 +1,11 @@
 {
-  "type": "anvilcraft:mineral_fountain_chance",
+  "type": "anvilcraft:mineral_fountain_replacement",
+  "chance": 0.01,
   "dimension": "minecraft:overworld",
   "from_block": {
     "blocks": "confluence:pearlstone"
   },
   "to_block": {
-    "block": "confluence:sanctification_topaz_ore",
-    "chance": 0.01
+    "block": "confluence:sanctification_topaz_ore"
   }
 }

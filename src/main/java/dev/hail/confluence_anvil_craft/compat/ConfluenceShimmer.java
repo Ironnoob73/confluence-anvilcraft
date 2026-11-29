@@ -18,13 +18,14 @@ import net.minecraft.world.item.crafting.RecipeHolder;
 import net.minecraft.world.item.crafting.SingleRecipeInput;
 import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.neoforge.fluids.FluidStack;
-import org.confluence.mod.common.CommonConfigs;
+import org.confluence.mod.common.ModCommonConfigs;
 import org.confluence.mod.common.data.GamePhase;
 import org.confluence.mod.common.data.saved.KillBoard;
 import org.confluence.mod.common.init.ModRecipes;
 import org.confluence.mod.common.init.ModTags;
 import org.confluence.mod.common.recipe.ItemTransmutationRecipe;
 import org.confluence.mod.mixed.IMinecraftServer;
+import org.confluence.mod.util.ModUtils;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -130,12 +131,12 @@ public final class ConfluenceShimmer {
      */
     private static Result decompose(ServerLevel level, ItemStack stack) {
         if (stack.getDamageValue() != 0) return null;
-        if (!CommonConfigs.SHIMMER_DECOMPOSE.get()) return null;
+        if (!ModCommonConfigs.SHIMMER_DECOMPOSE.get()) return null;
         MinecraftServer server = level.getServer();
         if (server == null) return null;
 
         HolderLookup.Provider registries = level.registryAccess();
-        boolean hardmode = IMinecraftServer.isHardmode(server);
+        boolean hardmode = ModUtils.isHardmode();
 
         for (RecipeHolder<?> holder : server.getRecipeManager().getRecipes()) {
             Recipe<?> recipe = holder.value();
