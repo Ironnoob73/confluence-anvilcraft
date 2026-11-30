@@ -7,7 +7,7 @@ items:
 ---
 
 <row halign="center">
-<item id="confluence:lead_anvil_hammer"/>
+<item id="confluence_anvil_craft:lead_anvil_hammer"/>
 </row>
 
 # <ref item="confluence_anvil_craft:lead_anvil_hammer"/>

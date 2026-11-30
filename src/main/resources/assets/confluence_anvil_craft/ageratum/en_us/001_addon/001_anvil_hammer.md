@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: "困难模式砧锤"
+  title: "Hardmode Anvil Hammer"
   icon: "confluence_anvil_craft:mythril_anvil_hammer"
 items:
   - confluence_anvil_craft:mythril_anvil_hammer
